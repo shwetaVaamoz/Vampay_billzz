@@ -1,0 +1,49 @@
+/* Main card style */
+.slider-card {
+  height: 220px;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 22px;
+  font-weight: 600;
+  transition: transform 0.6s ease, opacity 0.6s ease;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Middle card (straight) */
+.card-center {
+  transform: scale(1) rotate(0deg);
+  z-index: 3;
+  opacity: 1;
+}
+
+/* Left tilted card */
+.card-left {
+  transform: scale(0.85) rotate(-20deg);
+  opacity: 0.6;
+  z-index: 2;
+}
+
+/* Right tilted card */
+.card-right {
+  transform: scale(0.85) rotate(20deg);
+  opacity: 0.6;
+  z-index: 2;
+}
+
+/* Hover effect — when hovered, straighten & scale up */
+.slider-card:hover {
+  transform: scale(1.05) rotate(0deg);
+  opacity: 1;
+  z-index: 5;
+}
+.slick-slide {
+  width: 320px !important;   /* or whatever width your card needs */
+}
+
+.slick-list {
+  overflow: visible !important;  /* allow tilted cards to show */
+}
+

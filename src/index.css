@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply font-clash;
+  }
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+/* Allow rotated/scaled slides to be visible */
+.slick-track {
+  overflow: visible !important;
+}
+
+.slick-slide {
+  display: flex;
+  justify-content: center;
+}
+
+
+@layer components {
+  .text-12-medium {
+    @apply font-medium text-[12px];
+  }
+
+  .text-16-black {
+    @apply text-[16px] text-textPrimary font-thin;
+  }
+
+  .text-16-grey {
+    @apply text-[16px] text-textSecondary font-normal;
+  }
+  .text-16-semibold {
+    @apply font-semibold text-[16px];
+  }
+  .text-16-normal {
+    @apply font-normal text-[16px];
+  }
+  .text-18-bold {
+    @apply font-bold text-[18px];
+  }
+  .text-18-normal {
+    @apply font-normal text-[18px];
+  }
+  .text-18-semibold {
+    @apply font-semibold text-[18px];
+  }
+  .text-22-medium {
+    @apply font-medium text-[22px];
+  }
+  .text-24-semibold {
+    @apply font-semibold text-[24px];
+  }
+  .text-24-normal {
+    @apply font-normal text-[24px];
+  }
+  .text-32-semibold {
+    @apply font-semibold text-[32px];
+  }
+  .text-40-semibold {
+    @apply font-semibold text-[40px];
+  }
+  .text-48-black {
+    @apply text-[48px] text-textPrimary  font-semibold;
+  }
+  .text-48-grey {
+    @apply text-[48px] text-textSecondary  font-semibold;
+  }
+  .text-64-semibold {
+    @apply font-semibold text-[64px];
+  }
+  .text-64-normal {
+    @apply font-normal text-[64px];
+  }
+
+  .text-98-semibold {
+    @apply font-semibold text-[98px];
+  }
+  .text-98-normal {
+    @apply font-normal text-[98px];
+  }
+
+  .btn-primary {
+    @apply text-16-black bg-background hover:bg-primaryHover  rounded-xl;
+  }
+
+  .navbar-links {
+    @apply border shadow-subtle border-background bg-background py-3 px-8 m-10 rounded-full;
+  }
+
+  .hero-heading {
+    @apply text-textPrimary leading-none font-semibold text-[120px];
+  }
+
+  .hero-subtext {
+    @apply text-[120px] leading-none font-medium border-black mt-4  text-textPrimary;
+  }
+
+  .hero-button {
+    @apply px-8 py-3 bg-black text-white text-lg font-semibold rounded-full hover:bg-gray-800 transition duration-300 ease-in-out;
+  }
+
+  .custom-button {
+    @apply flex gap-2 border-2 font-medium text-[16px] border-background rounded-full px-4 py-4 bg-background;
+  }
+
+  .custom-button-hover:hover {
+    @apply bg-primaryHover border border-black rotate-45;
+  }
+}

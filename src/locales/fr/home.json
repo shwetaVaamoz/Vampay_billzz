@@ -1,0 +1,106 @@
+{
+    "navbar": {
+        "home": "Accueil",
+        "about": "À propos de nous",
+        "services": "Services",
+        "blog": "Blog",
+        "contact": "Contact"
+    },
+
+    "hero": {
+        "happyUsers": "20,800 UTILISATEURS SATISFAITS",
+        "line1": "Sans effort",
+        "line2": "Payer les factures",
+        "line3": "Rapidement et en toute sécurité"
+    },
+    "bills": {
+        "title": "Toutes vos factures,",
+        "subTitle": "À un seul clic",
+        "textLine1": "LES UTILISATEURS FONT CONFIANCE À",
+        "textLine2": "LA SIMPLICITÉ"
+    },
+    "servicesList": {
+        "mobile": "Recharge mobile",
+        "electricity": "Facture d'électricité",
+        "creditcard": "Facture de carte de crédit",
+        "fastag": "Recharge FASTag"
+    },
+    "features": {
+        "headTag": "Nos Superbes",
+        "subHeadTag": "Fonctionnalités",
+        "cards": {
+            "multipleOptions": {
+                "subheading": "Plusieurs Options",
+                "subPara": "Texte factice simplement du secteur de l'impression et de la composition. Lorem Ipsum a été le texte factice standard de l'industrie depuis le livre type. Il a survécu."
+            },
+            "onlinePayment": {
+                "subheading": "Paiement en ligne",
+                "subPara": "Texte factice simplement du secteur de l'impression et de la composition. Lorem Ipsum a été le texte factice standard de l'industrie depuis le livre type. Il a survécu."
+            }
+        }
+    },
+    "experience": {
+        "head1": "NOS UTILISATEURS CHERS",
+        "head2": "PARTAGENT LEUR",
+        "head3": "EXPÉRIENCE"
+    },
+    "testimonials": {
+        "list": [
+            {
+                "name": "Adam Smith",
+                "role": "Designer Web chez ",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+            },
+            {
+                "name": "Sarah Johnson",
+                "role": "Designer UI/UX chez Google",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+            },
+            {
+                "name": "Michael Lee",
+                "role": "Développeur Frontend chez Amazon",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+            }
+        ]
+    },
+    "downloadApp": {
+        "line1": "TÉLÉCHARGER L'APPLICATION DE FACTURES",
+        "line2": "ET CONNECTEZ",
+        "line3": "AUJOURD'HUI",
+        "appStoreLine1": "Télécharger sur",
+        "appStoreLine2": "l'App Store",
+        "googlePlayLine1": "Télécharger sur",
+        "googlePlayLine2": "Google Play"
+    },
+    "blog": {
+        "headTag": "Blog Récent",
+        "subHeadTag": "Article"
+    },
+    "blogPost": {
+        "firstPost": {
+            "date1": "12 Jan, 2025",
+            "title1": "Développements récents dans l'industrie des télécommunications.",
+            "date2": "15 Jan, 2025",
+            "title2": "Nouvelles technologies façonnant les télécommunications.",
+            "button": "Lire la suite"
+        },
+        "secondPost": {
+            "date1": "20 Jan, 2025",
+            "title1": "Tendances du marché des télécommunications.",
+            "date2": "22 Jan, 2025",
+            "title2": "Impact du déploiement de la 5G.",
+            "button": "Lire la suite"
+        }
+    },
+    "footer": {
+        "aboutUs": "À propos de nous",
+        "ourServices": "Nos services",
+        "contactUs": "Contactez-nous",
+        "privacyPolicy": "Politique de confidentialité",
+        "termsCondition": "Termes et conditions",
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "linkdin": "LinkedIn",
+        "copyright": "Copyright © {{brand}} {{year}}. Tous droits réservés"
+    }
+}

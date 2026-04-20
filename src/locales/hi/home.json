@@ -1,0 +1,107 @@
+{
+    "navbar": {
+        "home": "होम",
+        "about": "हमारे बारे में",
+        "services": "सेवाएँ",
+        "blog": "ब्लॉग",
+        "contact": "संपर्क"
+    },
+
+    "hero": {
+        "happyUsers": "20,800 खुश उपयोगकर्ता",
+        "line1": "आसानी से",
+        "line2": "बिल का भुगतान",
+        "line3": "तेज़ और सुरक्षित रूप से"
+    },
+    "bills": {
+        "title": "आपके सभी बिल,",
+        "subTitle": "एक टैप दूर",
+        "textLine1": "उपयोगकर्ता भरोसा करते हैं",
+        "textLine2": "सुविधा पर"
+    },
+    "servicesList": {
+        "mobile": "मोबाइल रिचार्ज",
+        "electricity": "बिजली का बिल",
+        "creditcard": "क्रेडिट कार्ड बिल",
+        "fastag": "FASTag रिचार्ज"
+    },
+    "features": {
+        "headTag": "हमारी शानदार",
+        "subHeadTag": "विशेषताएँ",
+        "cards": {
+            "multipleOptions": {
+                "subheading": "कई विकल्प",
+                "subPara": "प्रिंटिंग और टाइपसेटिंग उद्योग का सरल डमी टेक्स्ट। Lorem Ipsum उद्योग का मानक डमी टेक्स्ट रहा है और यह जीवित है।"
+            },
+            "onlinePayment": {
+                "subheading": "ऑनलाइन भुगतान",
+                "subPara": "प्रिंटिंग और टाइपसेटिंग उद्योग का सरल डमी टेक्स्ट। Lorem Ipsum उद्योग का मानक डमी टेक्स्ट रहा है और यह जीवित है।"
+            }
+        },
+        "experience": {
+            "head1": "हमारे प्रिय उपयोगकर्ता",
+            "head2": "साझा करते हैं",
+            "head3": "अनुभव"
+        }
+    },
+    "testimonials": {
+        "list": [
+            {
+                "name": "एडम स्मिथ",
+                "role": "एयरटेबल में वेब डिज़ाइनर",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+            },
+            {
+                "name": "सारा जॉनसन",
+                "role": "गूगल में UI/UX डिज़ाइनर",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+            },
+            {
+                "name": "माइकल ली",
+                "role": "अमेज़न में फ्रंटेंड डेवलपर",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+            }
+        ]
+    },
+    "downloadApp": {
+        "line1": "बिल्स ऐप डाउनलोड करें",
+        "line2": "और कनेक्ट करें",
+        "line3": "आज",
+        "appStoreLine1": "डाउनलोड करें",
+        "appStoreLine2": "App Store से",
+        "googlePlayLine1": "डाउनलोड करें",
+        "googlePlayLine2": "Google Play से"
+    },
+    "blog": {
+        "headTag": "हाल का ब्लॉग",
+        "subHeadTag": "पोस्ट"
+    },
+
+    "blogPost": {
+        "firstPost": {
+            "date1": "12 जनवरी, 2025",
+            "title1": "टेलीकॉम उद्योग में हाल के विकास।",
+            "date2": "15 जनवरी, 2025",
+            "title2": "टेलीकॉम को आकार देने वाली नई तकनीकें।",
+            "button": "और पढ़ें"
+        },
+        "secondPost": {
+            "date1": "20 जनवरी, 2025",
+            "title1": "टेलीकॉम बाजार के रुझान।",
+            "date2": "22 जनवरी, 2025",
+            "title2": "5G रोलआउट का प्रभाव।",
+            "button": "और पढ़ें"
+        }
+    },
+    "footer": {
+        "aboutUs": "हमारे बारे में",
+        "ourServices": "हमारी सेवाएँ",
+        "contactUs": "संपर्क करें",
+        "privacyPolicy": "गोपनीयता नीति",
+        "termsCondition": "नियम और शर्तें",
+        "facebook": "फेसबुक",
+        "instagram": "इंस्टाग्राम",
+        "linkdin": "लिंक्डइन",
+        "copyright": "कॉपीराइट © {{brand}} {{year}}। सभी अधिकार सुरक्षित"
+    }
+}

@@ -1,0 +1,106 @@
+{
+    "navbar": {
+        "home": "Inicio",
+        "about": "Acerca de",
+        "services": "Servicios",
+        "blog": "Blog",
+        "contact": "Contacto"
+    },
+    "hero": {
+        "happyUsers": "20,800 USUARIOS FELICES",
+        "line1": "Sin esfuerzo",
+        "line2": "Pagar facturas",
+        "line3": "Rápido y seguro"
+    },
+    "bills": {
+        "title": "Todas tus facturas,",
+        "subTitle": "A un toque",
+        "textLine1": "LOS USUARIOS CONFÍAN EN",
+        "textLine2": "LA COMODIDAD"
+    },
+    "servicesList": {
+        "mobile": "Recarga de móvil",
+        "electricity": "Factura de electricidad",
+        "creditcard": "Factura de tarjeta de crédito",
+        "fastag": "Recarga FASTag"
+    },
+    "features": {
+        "headTag": "Nuestros Asombrosos",
+        "subHeadTag": "Funciones",
+        "cards": {
+            "multipleOptions": {
+                "subheading": "Múltiples Opciones",
+                "subPara": "Texto ficticio simple de la industria de la impresión y la composición. Lorem Ipsum ha sido el texto ficticio estándar de la industria desde el libro de muestra de tipos. Ha sobrevivido."
+            },
+            "onlinePayment": {
+                "subheading": "Pago en línea",
+                "subPara": "Texto ficticio simple de la industria de la impresión y la composición. Lorem Ipsum ha sido el texto ficticio estándar de la industria desde el libro de muestra de tipos. Ha sobrevivido."
+            }
+        }
+    },
+    "experience": {
+        "head1": "NUESTROS QUERIDOS USUARIOS",
+        "head2": "COMPARTEN SU",
+        "head3": "EXPERIENCIA"
+    },
+    "testimonials": {
+        "list": [
+            {
+                "name": "Adam Smith",
+                "role": "Diseñador Web en ",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+            },
+            {
+                "name": "Sarah Johnson",
+                "role": "Diseñadora UI/UX en Google",
+                "description": "Diseñadora experimentada creando interfaces fáciles de usar y experiencias agradables."
+            },
+            {
+                "name": "Michael Lee",
+                "role": "Desarrollador Frontend en Amazon",
+                "description": "Apasionado por construir aplicaciones web escalables con código limpio."
+            }
+        ]
+    },
+    "downloadApp": {
+        "line1": "DESCARGAR LA APP DE FACTURAS",
+        "line2": "Y CONÉCTATE",
+        "line3": "HOY",
+        "appStoreLine1": "Descargar en",
+        "appStoreLine2": "App Store",
+        "googlePlayLine1": "Descargar en",
+        "googlePlayLine2": "Google Play"
+    },
+    "blog": {
+        "headTag": "Blog Reciente",
+        "subHeadTag": "Publicación"
+    },
+
+    "blogPost": {
+        "firstPost": {
+          "date1": "12 Ene, 2025",
+          "title1": "Desarrollos recientes en la industria de telecomunicaciones.",
+          "date2": "15 Ene, 2025",
+          "title2": "Nuevas tecnologías que dan forma a las telecomunicaciones.",
+          "button": "Leer más"
+        },
+        "secondPost": {
+          "date1": "20 Ene, 2025",
+          "title1": "Tendencias del mercado de telecomunicaciones.",
+          "date2": "22 Ene, 2025",
+          "title2": "Impacto del despliegue de 5G.",
+          "button": "Leer más"
+        }
+      },
+    "footer": {
+        "aboutUs": "Sobre nosotros",
+        "ourServices": "Nuestros servicios",
+        "contactUs": "Contáctanos",
+        "privacyPolicy": "Política de privacidad",
+        "termsCondition": "Términos y condiciones",
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "linkdin": "LinkedIn",
+        "copyright": "Copyright © {{brand}} {{year}}. Todos los derechos reservados"
+    }
+}

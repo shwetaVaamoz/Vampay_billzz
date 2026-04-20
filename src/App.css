@@ -1,0 +1,92 @@
+@import url("https://fonts.cdnfonts.com/css/clash-display");
+
+@font-face {
+  font-family: "ClashDisplay";
+  src: url("/src/assets/fonts/ClashDisplay-Regular.otf") format("opentype"),
+    url("/src/assets/fonts/ClashDisplay-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-weight: 500;
+  font-weight: 600;
+  font-weight: 700;
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@keyframes fade-scale {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+/* For Chrome, Safari, Edge */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* For Firefox */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+/* For IE/Edge Legacy */
+.no-scrollbar {
+  -ms-overflow-style: none;
+}
+
+
+.hover-slide {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.hover-slide .text-original {
+  display: block;
+  transform: translateY(0);
+  transition: transform 0.3s ease;
+}
+
+.hover-slide .text-hover {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+  white-space: nowrap;
+}
+
+.hover-slide:hover .text-original {
+  transform: translateY(-100%);
+}
+
+.hover-slide:hover .text-hover {
+  transform: translateY(0);
+}
+
+/* ----------------- */
+.underline-slide {
+  display: block;
+  height: 4px;
+  width: 100%;
+  background-color: #c9ff53; /* primaryHover */
+  transform: scaleY(0);
+  transition: transform 0.1s ease;
+}
+
+.underline-slide.active,
+.hover-slide:hover + .underline-slide {
+  transform: scaleX(1);
+}
+
+.nav-truncate {
+  max-width: 80px;       /* adjust width as needed */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: inline-block;
+}

@@ -1,0 +1,108 @@
+{
+    "navbar": {
+        "home": "Home",
+        "about": "About",
+        "services": "Services",
+        "blog": "Blog",
+        "contact": "Contact"
+    },
+    "hero": {
+        "happyUsers": "80,000 HAPPY USERS",
+        "line1": "Effortlessly",
+        "line2": "Pay Bills",
+        "line3": "Fast & Securely"
+    },
+    "bills": {
+        "title": "All Your Bills,",
+        "subTitle": "One Tap Away",
+        "textLine1": "USERS TRUST THE",
+        "textLine2": "CONVENIENCE"
+    },
+
+    "servicesList": {
+        "mobile": "Mobile Recharge",
+        "electricity": "Electricity Bill",
+        "creditcard": "Credit Card Bill",
+        "fastag": "FASTag Recharge"
+    },
+    "features": {
+        "headTag": "Our Awesome",
+        "subHeadTag": "Features",
+        "cards": {
+            "multipleOptions": {
+                "subheading": "Multiple Options",
+                "subPara": "Pay all your essential bills in one place—from mobile and DTH to utilities and rent. Fast, simple, and designed for everyday convenience."
+            },
+            "onlinePayment": {
+                "subheading": "Online Payment",
+                "subPara": "Make secure online payments in seconds. From recharges to bill payments, everything is processed instantly with a smooth and reliable experience."
+
+            }
+        }
+    },
+    "experience": {
+        "head1": "OUR BELOVED USERS",
+        "head2": "SHARE THEIR",
+        "head3": "EXPERIENCE"
+    },
+    "testimonials": {
+        "list": [
+            {
+                "name": "Amit Sharma",
+                "role": "Bussiness Owner",
+                "description": "What I appreciate most about Billzz is the convenience it offers daily. I can manage multiple payments like rent, mobile, and utilities without switching apps. It saves time, reduces effort, and makes the entire experience simple and stress-free for me."
+            },
+            {
+                "name": "Sneha Iyer",
+                "role": "Freelancer, Mumbai",
+                "description": "Paying bills used to be time-consuming, but Billzz has changed that for me. The app is easy to use and payments are processed instantly without delays or failures. It gives me confidence knowing all my transactions are secure and completed without any issues."
+            },
+            {
+                "name": "Rohan Mehta",
+                "role": "Working Professional",
+                "description": "Billzz has completely simplified the way I manage my monthly payments. From mobile recharge to electricity and DTH bills, everything is handled in one place without any hassle. The process is smooth, quick, and reliable every single time I use it."
+            }
+        ]
+    },
+    "downloadApp": {
+        "line1": "DOWNLOAD BILLZZ APP ",
+        "line2": "AND CONNECT",
+        "line3": "TODAY",
+        "appStoreLine1": "Download on the",
+        "appStoreLine2": "App Store",
+        "googlePlayLine1": "Download on the",
+        "googlePlayLine2": "Google Play"
+    },
+    "blog": {
+        "headTag": "Recent Blog",
+        "subHeadTag": "Post"
+    },
+
+    "blogPost": {
+        "firstPost": {
+            "date1": "Jan 12, 2025",
+            "title1": "Recent Developments in the telecom industry.",
+            "date2": "Jan 15, 2025",
+            "title2": "New technologies shaping telecom.",
+            "button": "Read More"
+        },
+        "secondPost": {
+            "date1": "Jan 20, 2025",
+            "title1": "Telecom market trends.",
+            "date2": "Jan 22, 2025",
+            "title2": "Impact of 5G rollout.",
+            "button": "Read More"
+        }
+    },
+    "footer": {
+        "aboutUs": "About Us",
+        "ourServices": "Our Services",
+        "contactUs": "Contact Us",
+        "privacyPolicy": "Privacy Policy",
+        "termsCondition": "Terms & Condition",
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "linkdin": "LinkedIn",
+        "copyright": "Copyright © {{brand}} {{year}}. All rights reserved"
+    }
+}
